@@ -71,18 +71,18 @@ project:
         - file: pages/Problema_B5_S10_1.ipynb
         - file: pages/Problema_B5_S10_2.ipynb
         - file: pages/Problema_B5_S10_3.ipynb
-    # - title: Seminario 11 - Circuitos ferromagnéticos
-    #   children:
-    #     - file: pages/Problema_B5_S11_1.ipynb
-    #     - file: pages/Problema_B5_S11_2.ipynb
-    # - title: Seminario 12 - Inducción magnética y energía magnética
-    #   children:
-    #     - file: pages/Problema_B6_S12_1.ipynb
-    #     - file: pages/Problema_B6_S12_2.ipynb
-    #     - file: pages/Problema_B6_S12_3.ipynb
-    #     - file: pages/Problema_B6_S12_4.ipynb
-    #     - file: pages/Problema_B6_S12_5.ipynb
-    #     - file: pages/Problema_B6_S12_6.ipynb
+    - title: Seminario 11 - Circuitos ferromagnéticos
+      children:
+        - file: pages/Problema_B5_S11_1.ipynb
+        - file: pages/Problema_B5_S11_2.ipynb
+    - title: Seminario 12 - Inducción magnética y energía magnética
+      children:
+        - file: pages/Problema_B6_S12_1.ipynb
+        - file: pages/Problema_B6_S12_2.ipynb
+        - file: pages/Problema_B6_S12_3.ipynb
+        - file: pages/Problema_B6_S12_4.ipynb
+        - file: pages/Problema_B6_S12_5.ipynb
+        - file: pages/Problema_B6_S12_6.ipynb
     # - title: Ejercicios de examen de Magnetostática
     #   children:
     #     - file: pages/Ejercicios_examen_magnetostatica.ipynb
