@@ -94,7 +94,7 @@ project:
     #     - file: pages/e1a2526.ipynb
     # - title: Examen de 2a Convocatoria
     #   children:
-    #     - file: pages/e2a2526.ipynb
+    #     - file: pages/e2a2526.ipynb 
 
 site:
   template: book-theme
