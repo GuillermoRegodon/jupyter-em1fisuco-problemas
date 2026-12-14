@@ -83,6 +83,9 @@ project:
         - file: pages/Problema_B6_S12_4.ipynb
         - file: pages/Problema_B6_S12_5.ipynb
         - file: pages/Problema_B6_S12_6.ipynb
+    - title: Resumen de las presentaciones de los seminarios 8 a 12
+      children:
+        - file: pages/Actividades_3.ipynb
     # - title: Ejercicios de examen de Magnetostática
     #   children:
     #     - file: pages/Ejercicios_examen_magnetostatica.ipynb
